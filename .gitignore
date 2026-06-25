@@ -1,0 +1,6 @@
+design_assets/
+docx_unpacked/
+node_modules/
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
